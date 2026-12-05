@@ -1,0 +1,26 @@
+command_id: 7E0.2211BA
+test_cases:
+- expected_values:
+    SQ5_OIL_LEVEL: 69.664
+  response: 7E8056211BA4408
+- expected_values:
+    SQ5_OIL_LEVEL: 74.88
+  response: 7E8056211BA4920
+- expected_values:
+    SQ5_OIL_LEVEL: 77.456
+  response: 7E8056211BA4BA4
+- expected_values:
+    SQ5_OIL_LEVEL: 81.552
+  response: 7E8056211BA4FA4
+- expected_values:
+    SQ5_OIL_LEVEL: 83.768
+  response: 7E8056211BA51CE
+- expected_values:
+    SQ5_OIL_LEVEL: 84.048
+  response: 7E8056211BA5214
+- expected_values:
+    SQ5_OIL_LEVEL: 84.344
+  response: 7E8056211BA525E
+- expected_values:
+    SQ5_OIL_LEVEL: 87.84
+  response: 7E8056211BA55C8

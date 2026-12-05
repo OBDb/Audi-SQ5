@@ -1,0 +1,20 @@
+command_id: 7E1.222B1B
+test_cases:
+- expected_values:
+    SQ5_TIRE_FL_SPD: 0
+  response: 7E905622B1B0000
+- expected_values:
+    SQ5_TIRE_FL_SPD: 59.6
+  response: 7E905622B1B0254
+- expected_values:
+    SQ5_TIRE_FL_SPD: 71.3
+  response: 7E905622B1B02C9
+- expected_values:
+    SQ5_TIRE_FL_SPD: 99.3
+  response: 7E905622B1B03E1
+- expected_values:
+    SQ5_TIRE_FL_SPD: 116.3
+  response: 7E905622B1B048B
+- expected_values:
+    SQ5_TIRE_FL_SPD: 116.6
+  response: 7E905622B1B048E

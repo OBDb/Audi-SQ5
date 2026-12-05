@@ -1,0 +1,17 @@
+command_id: 7E0.2210E0
+test_cases:
+- expected_values:
+    SQ5_ODO_3: 136476
+  response: 7E8076210E00002151C
+- expected_values:
+    SQ5_ODO_3: 136477
+  response: 7E8076210E00002151D
+- expected_values:
+    SQ5_ODO_3: 136482
+  response: 7E8076210E000021522
+- expected_values:
+    SQ5_ODO_3: 136485
+  response: 7E8076210E000021525
+- expected_values:
+    SQ5_ODO_3: 136489
+  response: 7E8076210E000021529
