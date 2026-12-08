@@ -15,3 +15,6 @@ test_cases:
 - expected_values:
     SQ5_ODO_3: 136489
   response: 7E8076210E000021529
+- expected_values:
+    SQ5_ODO_3: 136956
+  response: 7E8076210E0000216FC
