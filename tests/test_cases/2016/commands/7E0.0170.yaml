@@ -141,16 +141,44 @@ test_cases:
     7E8100C417012000003
     7E821FA000003F300AA
 - expected_values:
-    BP_A_ACT: 53.21875
+    BP_A_ACT: 35.28125
     BP_A_ACT_SUP: 1
     BP_A_CMD: 0
     BP_A_CMD_SUP: 0
     BP_A_SUP: 0
-    BP_B_ACT: 52.9375
+    BP_B_ACT: 34.96875
     BP_B_ACT_SUP: 1
     BP_B_CMD: 0
     BP_B_CMD_SUP: 0
     BP_B_SUP: 0
   response: |-
-    7E8100C417012000006
-    7E821A70000069E00AA
+    7E8100C417012000004
+    7E821690000045F00AA
+- expected_values:
+    BP_A_ACT: 103.21875
+    BP_A_ACT_SUP: 1
+    BP_A_CMD: 0
+    BP_A_CMD_SUP: 0
+    BP_A_SUP: 0
+    BP_B_ACT: 103.09375
+    BP_B_ACT_SUP: 1
+    BP_B_CMD: 0
+    BP_B_CMD_SUP: 0
+    BP_B_SUP: 0
+  response: |-
+    7E8100C41701200000C
+    7E821E700000CE300AA
+- expected_values:
+    BP_A_ACT: 133.8125
+    BP_A_ACT_SUP: 1
+    BP_A_CMD: 0
+    BP_A_CMD_SUP: 0
+    BP_A_SUP: 0
+    BP_B_ACT: 133.75
+    BP_B_ACT_SUP: 1
+    BP_B_CMD: 0
+    BP_B_CMD_SUP: 0
+    BP_B_SUP: 0
+  response: |-
+    7E8100C417012000010
+    7E821BA000010B800AA
